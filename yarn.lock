@@ -1710,100 +1710,100 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@voidzero-dev/vite-plus-darwin-arm64@npm:0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5":
-  version: 0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5
-  resolution: "@voidzero-dev/vite-plus-darwin-arm64@npm:0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5::__archiveUrl=https%3A%2F%2Fregistry-bridge.viteplus.dev%2Ftarballs%2F%40voidzero-dev%2Fvite-plus-darwin-arm64%2F0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5%2Fc0bb6c8942a08fef298f998fb0f01b5b705bdfbd.tgz"
+"@voidzero-dev/vite-plus-darwin-arm64@npm:0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac":
+  version: 0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac
+  resolution: "@voidzero-dev/vite-plus-darwin-arm64@npm:0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac::__archiveUrl=https%3A%2F%2Fregistry-bridge.viteplus.dev%2Ftarballs%2F%40voidzero-dev%2Fvite-plus-darwin-arm64%2F0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac%2F6b36ea8198ec50d42c79a47a9ec68831ba91c7ff.tgz"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@voidzero-dev/vite-plus-darwin-x64@npm:0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5":
-  version: 0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5
-  resolution: "@voidzero-dev/vite-plus-darwin-x64@npm:0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5::__archiveUrl=https%3A%2F%2Fregistry-bridge.viteplus.dev%2Ftarballs%2F%40voidzero-dev%2Fvite-plus-darwin-x64%2F0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5%2F42b6aa5ae7f5952e42ba2998e99350eed98ccab4.tgz"
+"@voidzero-dev/vite-plus-darwin-x64@npm:0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac":
+  version: 0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac
+  resolution: "@voidzero-dev/vite-plus-darwin-x64@npm:0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac::__archiveUrl=https%3A%2F%2Fregistry-bridge.viteplus.dev%2Ftarballs%2F%40voidzero-dev%2Fvite-plus-darwin-x64%2F0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac%2F07b190614506a4a40c25e203a3c3828734d839b4.tgz"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@voidzero-dev/vite-plus-linux-arm64-gnu@npm:0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5":
-  version: 0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5
-  resolution: "@voidzero-dev/vite-plus-linux-arm64-gnu@npm:0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5::__archiveUrl=https%3A%2F%2Fregistry-bridge.viteplus.dev%2Ftarballs%2F%40voidzero-dev%2Fvite-plus-linux-arm64-gnu%2F0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5%2F893813b5cb36b639cbbd4f6e455ce4582940d785.tgz"
+"@voidzero-dev/vite-plus-linux-arm64-gnu@npm:0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac":
+  version: 0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac
+  resolution: "@voidzero-dev/vite-plus-linux-arm64-gnu@npm:0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac::__archiveUrl=https%3A%2F%2Fregistry-bridge.viteplus.dev%2Ftarballs%2F%40voidzero-dev%2Fvite-plus-linux-arm64-gnu%2F0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac%2F34cd0d81b65a2065b456c23573882c604d473774.tgz"
   conditions: os=linux & cpu=arm64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@voidzero-dev/vite-plus-linux-arm64-musl@npm:0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5":
-  version: 0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5
-  resolution: "@voidzero-dev/vite-plus-linux-arm64-musl@npm:0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5::__archiveUrl=https%3A%2F%2Fregistry-bridge.viteplus.dev%2Ftarballs%2F%40voidzero-dev%2Fvite-plus-linux-arm64-musl%2F0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5%2Ff8e0f8cf8e9c16f51d336d83252dd1eab544fe54.tgz"
+"@voidzero-dev/vite-plus-linux-arm64-musl@npm:0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac":
+  version: 0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac
+  resolution: "@voidzero-dev/vite-plus-linux-arm64-musl@npm:0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac::__archiveUrl=https%3A%2F%2Fregistry-bridge.viteplus.dev%2Ftarballs%2F%40voidzero-dev%2Fvite-plus-linux-arm64-musl%2F0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac%2F77cc57b4eac532895012d35da159f4513e06660b.tgz"
   conditions: os=linux & cpu=arm64 & libc=musl
   languageName: node
   linkType: hard
 
-"@voidzero-dev/vite-plus-linux-x64-gnu@npm:0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5":
-  version: 0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5
-  resolution: "@voidzero-dev/vite-plus-linux-x64-gnu@npm:0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5::__archiveUrl=https%3A%2F%2Fregistry-bridge.viteplus.dev%2Ftarballs%2F%40voidzero-dev%2Fvite-plus-linux-x64-gnu%2F0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5%2F36f5d5259313accbcaacf1d5ba4ddabd7d59542c.tgz"
+"@voidzero-dev/vite-plus-linux-x64-gnu@npm:0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac":
+  version: 0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac
+  resolution: "@voidzero-dev/vite-plus-linux-x64-gnu@npm:0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac::__archiveUrl=https%3A%2F%2Fregistry-bridge.viteplus.dev%2Ftarballs%2F%40voidzero-dev%2Fvite-plus-linux-x64-gnu%2F0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac%2F9ff2f90e16c6d74a4f2b04c3fb76791e1202700d.tgz"
   conditions: os=linux & cpu=x64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@voidzero-dev/vite-plus-linux-x64-musl@npm:0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5":
-  version: 0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5
-  resolution: "@voidzero-dev/vite-plus-linux-x64-musl@npm:0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5::__archiveUrl=https%3A%2F%2Fregistry-bridge.viteplus.dev%2Ftarballs%2F%40voidzero-dev%2Fvite-plus-linux-x64-musl%2F0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5%2Fa3ba532c4e2298fcbe981db43fb399df778aae35.tgz"
+"@voidzero-dev/vite-plus-linux-x64-musl@npm:0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac":
+  version: 0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac
+  resolution: "@voidzero-dev/vite-plus-linux-x64-musl@npm:0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac::__archiveUrl=https%3A%2F%2Fregistry-bridge.viteplus.dev%2Ftarballs%2F%40voidzero-dev%2Fvite-plus-linux-x64-musl%2F0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac%2F951a6b4e9c9bc140ec314396f91e4fd98d0eb4ae.tgz"
   conditions: os=linux & cpu=x64 & libc=musl
   languageName: node
   linkType: hard
 
-"@voidzero-dev/vite-plus-win32-arm64-msvc@npm:0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5":
-  version: 0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5
-  resolution: "@voidzero-dev/vite-plus-win32-arm64-msvc@npm:0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5::__archiveUrl=https%3A%2F%2Fregistry-bridge.viteplus.dev%2Ftarballs%2F%40voidzero-dev%2Fvite-plus-win32-arm64-msvc%2F0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5%2Fdbb118bd19e0ab3005a96cd1c08d3bf287d62640.tgz"
+"@voidzero-dev/vite-plus-win32-arm64-msvc@npm:0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac":
+  version: 0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac
+  resolution: "@voidzero-dev/vite-plus-win32-arm64-msvc@npm:0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac::__archiveUrl=https%3A%2F%2Fregistry-bridge.viteplus.dev%2Ftarballs%2F%40voidzero-dev%2Fvite-plus-win32-arm64-msvc%2F0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac%2F9bd928664126985f24cf9cda4cd9605ae765becc.tgz"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
 
-"@voidzero-dev/vite-plus-win32-x64-msvc@npm:0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5":
-  version: 0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5
-  resolution: "@voidzero-dev/vite-plus-win32-x64-msvc@npm:0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5::__archiveUrl=https%3A%2F%2Fregistry-bridge.viteplus.dev%2Ftarballs%2F%40voidzero-dev%2Fvite-plus-win32-x64-msvc%2F0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5%2F55d1e4b47dbea054b482f9526a4d78ca1bf01989.tgz"
+"@voidzero-dev/vite-plus-win32-x64-msvc@npm:0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac":
+  version: 0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac
+  resolution: "@voidzero-dev/vite-plus-win32-x64-msvc@npm:0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac::__archiveUrl=https%3A%2F%2Fregistry-bridge.viteplus.dev%2Ftarballs%2F%40voidzero-dev%2Fvite-plus-win32-x64-msvc%2F0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac%2Fa697fe47832d08a45734a62b3b3ea870f92837d3.tgz"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
 
-"@yuku-toolchain/darwin-arm64@npm:0.28.1":
-  version: 0.28.1
-  resolution: "@yuku-toolchain/darwin-arm64@npm:0.28.1::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40yuku-toolchain%2Fdarwin-arm64%2F-%2Fdarwin-arm64-0.28.1.tgz"
+"@yuku-toolchain/darwin-arm64@npm:0.29.0":
+  version: 0.29.0
+  resolution: "@yuku-toolchain/darwin-arm64@npm:0.29.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40yuku-toolchain%2Fdarwin-arm64%2F-%2Fdarwin-arm64-0.29.0.tgz"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@yuku-toolchain/darwin-x64@npm:0.28.1":
-  version: 0.28.1
-  resolution: "@yuku-toolchain/darwin-x64@npm:0.28.1::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40yuku-toolchain%2Fdarwin-x64%2F-%2Fdarwin-x64-0.28.1.tgz"
+"@yuku-toolchain/darwin-x64@npm:0.29.0":
+  version: 0.29.0
+  resolution: "@yuku-toolchain/darwin-x64@npm:0.29.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40yuku-toolchain%2Fdarwin-x64%2F-%2Fdarwin-x64-0.29.0.tgz"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@yuku-toolchain/linux-arm64@npm:0.28.1":
-  version: 0.28.1
-  resolution: "@yuku-toolchain/linux-arm64@npm:0.28.1::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40yuku-toolchain%2Flinux-arm64%2F-%2Flinux-arm64-0.28.1.tgz"
+"@yuku-toolchain/linux-arm64@npm:0.29.0":
+  version: 0.29.0
+  resolution: "@yuku-toolchain/linux-arm64@npm:0.29.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40yuku-toolchain%2Flinux-arm64%2F-%2Flinux-arm64-0.29.0.tgz"
   conditions: os=linux & cpu=arm64
   languageName: node
   linkType: hard
 
-"@yuku-toolchain/linux-x64@npm:0.28.1":
-  version: 0.28.1
-  resolution: "@yuku-toolchain/linux-x64@npm:0.28.1::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40yuku-toolchain%2Flinux-x64%2F-%2Flinux-x64-0.28.1.tgz"
+"@yuku-toolchain/linux-x64@npm:0.29.0":
+  version: 0.29.0
+  resolution: "@yuku-toolchain/linux-x64@npm:0.29.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40yuku-toolchain%2Flinux-x64%2F-%2Flinux-x64-0.29.0.tgz"
   conditions: os=linux & cpu=x64
   languageName: node
   linkType: hard
 
-"@yuku-toolchain/win32-arm64@npm:0.28.1":
-  version: 0.28.1
-  resolution: "@yuku-toolchain/win32-arm64@npm:0.28.1::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40yuku-toolchain%2Fwin32-arm64%2F-%2Fwin32-arm64-0.28.1.tgz"
+"@yuku-toolchain/win32-arm64@npm:0.29.0":
+  version: 0.29.0
+  resolution: "@yuku-toolchain/win32-arm64@npm:0.29.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40yuku-toolchain%2Fwin32-arm64%2F-%2Fwin32-arm64-0.29.0.tgz"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
 
-"@yuku-toolchain/win32-x64@npm:0.28.1":
-  version: 0.28.1
-  resolution: "@yuku-toolchain/win32-x64@npm:0.28.1::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40yuku-toolchain%2Fwin32-x64%2F-%2Fwin32-x64-0.28.1.tgz"
+"@yuku-toolchain/win32-x64@npm:0.29.0":
+  version: 0.29.0
+  resolution: "@yuku-toolchain/win32-x64@npm:0.29.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40yuku-toolchain%2Fwin32-x64%2F-%2Fwin32-x64-0.29.0.tgz"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
@@ -4871,7 +4871,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"postcss@npm:^8.5.33":
+"postcss@npm:^8.5.34":
   version: 8.5.34
   resolution: "postcss@npm:8.5.34::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2Fpostcss%2F-%2Fpostcss-8.5.34.tgz"
   dependencies:
@@ -6165,9 +6165,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vite-plus@npm:0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5":
-  version: 0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5
-  resolution: "vite-plus@npm:0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5::__archiveUrl=https%3A%2F%2Fregistry-bridge.viteplus.dev%2Ftarballs%2Fvite-plus%2F0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5%2F97f38f9c2e023242fd2048feec17d856ca4526ba.tgz"
+"vite-plus@npm:0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac":
+  version: 0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac
+  resolution: "vite-plus@npm:0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac::__archiveUrl=https%3A%2F%2Fregistry-bridge.viteplus.dev%2Ftarballs%2Fvite-plus%2F0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac%2Fcf98f19adf5975ff1aeb4ece085095e340b48d11.tgz"
   dependencies:
     "@oxc-project/runtime": "npm:=0.161.0"
     "@oxc-project/types": "npm:=0.161.0"
@@ -6179,18 +6179,18 @@ __metadata:
     "@vitest/snapshot": "npm:5.1.2"
     "@vitest/spy": "npm:5.1.2"
     "@vitest/utils": "npm:5.1.2"
-    "@voidzero-dev/vite-plus-darwin-arm64": "npm:0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5"
-    "@voidzero-dev/vite-plus-darwin-x64": "npm:0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5"
-    "@voidzero-dev/vite-plus-linux-arm64-gnu": "npm:0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5"
-    "@voidzero-dev/vite-plus-linux-arm64-musl": "npm:0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5"
-    "@voidzero-dev/vite-plus-linux-x64-gnu": "npm:0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5"
-    "@voidzero-dev/vite-plus-linux-x64-musl": "npm:0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5"
-    "@voidzero-dev/vite-plus-win32-arm64-msvc": "npm:0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5"
-    "@voidzero-dev/vite-plus-win32-x64-msvc": "npm:0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5"
+    "@voidzero-dev/vite-plus-darwin-arm64": "npm:0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac"
+    "@voidzero-dev/vite-plus-darwin-x64": "npm:0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac"
+    "@voidzero-dev/vite-plus-linux-arm64-gnu": "npm:0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac"
+    "@voidzero-dev/vite-plus-linux-arm64-musl": "npm:0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac"
+    "@voidzero-dev/vite-plus-linux-x64-gnu": "npm:0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac"
+    "@voidzero-dev/vite-plus-linux-x64-musl": "npm:0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac"
+    "@voidzero-dev/vite-plus-win32-arm64-msvc": "npm:0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac"
+    "@voidzero-dev/vite-plus-win32-x64-msvc": "npm:0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac"
     oxfmt: "npm:=0.81.0"
     oxlint: "npm:=1.96.0"
     tsrs: "npm:=7.1.0-beta.tsrs7"
-    vite: "npm:@voidzero-dev/vite-plus-core@0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5"
+    vite: "npm:@voidzero-dev/vite-plus-core@0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac"
     vitest: "npm:5.1.2"
   peerDependencies:
     "@vitest/browser-playwright": 5.1.2
@@ -6224,29 +6224,29 @@ __metadata:
     vp: ./bin/vp
     vpr: ./bin/vpr
     vpx: ./bin/vpx
-  checksum: 10c0/48f91b6a7407ce9f6a78c2ab2c63a16a860087045f2cd247cf6ae20e830a4cb4a5eba68b1e0b56c83ed292213097806c066fd736d82df9449f94b416ab63bdf5
+  checksum: 10c0/9c91c55558b5edb4242671f971ea97e439325dfda88aa42421229aff744956840382024ed28be9c7e01a1fecfd88ab87a7ff241b2f366c25953b00fff106bf61
   languageName: node
   linkType: hard
 
-"vite@npm:@voidzero-dev/vite-plus-core@0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5":
-  version: 0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5
-  resolution: "@voidzero-dev/vite-plus-core@npm:0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5::__archiveUrl=https%3A%2F%2Fregistry-bridge.viteplus.dev%2Ftarballs%2F%40voidzero-dev%2Fvite-plus-core%2F0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5%2Facd66fa18d4a5f061edac20841132dd002f49e2b.tgz"
+"vite@npm:@voidzero-dev/vite-plus-core@0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac":
+  version: 0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac
+  resolution: "@voidzero-dev/vite-plus-core@npm:0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac::__archiveUrl=https%3A%2F%2Fregistry-bridge.viteplus.dev%2Ftarballs%2F%40voidzero-dev%2Fvite-plus-core%2F0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac%2F356908d4817de4260bf1997fc05682fb77f0ecaf.tgz"
   dependencies:
     "@oxc-project/runtime": "npm:=0.161.0"
     "@oxc-project/types": "npm:=0.161.0"
-    "@voidzero-dev/vite-plus-darwin-arm64": "npm:0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5"
-    "@voidzero-dev/vite-plus-darwin-x64": "npm:0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5"
-    "@voidzero-dev/vite-plus-linux-arm64-gnu": "npm:0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5"
-    "@voidzero-dev/vite-plus-linux-arm64-musl": "npm:0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5"
-    "@voidzero-dev/vite-plus-linux-x64-gnu": "npm:0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5"
-    "@voidzero-dev/vite-plus-linux-x64-musl": "npm:0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5"
-    "@voidzero-dev/vite-plus-win32-arm64-msvc": "npm:0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5"
-    "@voidzero-dev/vite-plus-win32-x64-msvc": "npm:0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5"
+    "@voidzero-dev/vite-plus-darwin-arm64": "npm:0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac"
+    "@voidzero-dev/vite-plus-darwin-x64": "npm:0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac"
+    "@voidzero-dev/vite-plus-linux-arm64-gnu": "npm:0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac"
+    "@voidzero-dev/vite-plus-linux-arm64-musl": "npm:0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac"
+    "@voidzero-dev/vite-plus-linux-x64-gnu": "npm:0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac"
+    "@voidzero-dev/vite-plus-linux-x64-musl": "npm:0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac"
+    "@voidzero-dev/vite-plus-win32-arm64-msvc": "npm:0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac"
+    "@voidzero-dev/vite-plus-win32-x64-msvc": "npm:0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac"
     fsevents: "npm:~2.3.3"
     lightningcss: "npm:^1.33.0"
     napi-windows-process-start-time: "npm:^0.1.0"
-    postcss: "npm:^8.5.33"
-    yuku: "npm:0.28.1"
+    postcss: "npm:^8.5.34"
+    yuku: "npm:0.29.0"
   peerDependencies:
     "@arethetypeswrong/core": ^0.18.1
     "@types/node": ^20.19.0 || >=22.12.0
@@ -6333,7 +6333,7 @@ __metadata:
       optional: true
     yaml:
       optional: true
-  checksum: 10c0/4c64e67665d228c612b244dfae587a7675085cd80e50073148e0b177693fca37fa7b6565cce9f1ffa59974ade25e194107f4ad573ea3da4384b75beb2bf1a7be
+  checksum: 10c0/d3c0745d28f867902ccbe5f97544f0745c0ea1a757d605a3e8f9158a7a859324d8fce32ed3add779d062451a8003920e5dff00c1f91d11d07a3515d2c1fbb70f
   languageName: node
   linkType: hard
 
@@ -6648,18 +6648,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"yuku@npm:0.28.1":
-  version: 0.28.1
-  resolution: "yuku@npm:0.28.1::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2Fyuku%2F-%2Fyuku-0.28.1.tgz"
+"yuku@npm:0.29.0":
+  version: 0.29.0
+  resolution: "yuku@npm:0.29.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2Fyuku%2F-%2Fyuku-0.29.0.tgz"
   dependencies:
-    "@yuku-toolchain/darwin-arm64": "npm:0.28.1"
-    "@yuku-toolchain/darwin-x64": "npm:0.28.1"
-    "@yuku-toolchain/linux-arm64": "npm:0.28.1"
-    "@yuku-toolchain/linux-x64": "npm:0.28.1"
-    "@yuku-toolchain/win32-arm64": "npm:0.28.1"
-    "@yuku-toolchain/win32-x64": "npm:0.28.1"
+    "@yuku-toolchain/darwin-arm64": "npm:0.29.0"
+    "@yuku-toolchain/darwin-x64": "npm:0.29.0"
+    "@yuku-toolchain/linux-arm64": "npm:0.29.0"
+    "@yuku-toolchain/linux-x64": "npm:0.29.0"
+    "@yuku-toolchain/win32-arm64": "npm:0.29.0"
+    "@yuku-toolchain/win32-x64": "npm:0.29.0"
   peerDependencies:
-    "@yuku-toolchain/wasm": 0.28.1
+    "@yuku-toolchain/wasm": 0.29.0
   dependenciesMeta:
     "@yuku-toolchain/darwin-arm64":
       optional: true
@@ -6676,6 +6676,6 @@ __metadata:
   peerDependenciesMeta:
     "@yuku-toolchain/wasm":
       optional: true
-  checksum: 10c0/672cc3343964c07ea4968378b022de7b2986d6497737d92cd6756be85a01a6026163bb9bfe1865972a97bea906a21f570a19f6a49dfc0f060fb5ca821a001e71
+  checksum: 10c0/28c652e3629d29d38081c7a806f743a1cb92fa5210d188fe6d0966a70a4430049b2943985a961017ad940c52e37cdcc1774d0f17a8912fb5f19392866e8ed551
   languageName: node
   linkType: hard
